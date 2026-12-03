@@ -6,6 +6,7 @@ import 'pages/homePage.dart';
 import 'pages/patchPage.dart';
 import 'pages/postPage.dart';
 import 'pages/putPage.dart';
+import 'pages/contactListPage.dart';
 
 void main() {
   runApp(const MyApp());
@@ -25,6 +26,7 @@ class MyApp extends StatelessWidget {
         '/putpage': (context) => PutPage(),
         '/deletepage': (context) => DeletePage(),
         '/patchpage': (context) => PatchPage(),
+        '/contactlistpage': (context) => ContactListPage(),
       },
       initialRoute: '/',
     );
